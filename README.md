@@ -46,6 +46,12 @@ CD 이미지는 읽기만 합니다. 설치가 끝나면 이미지나 CD가 없�
 - 게임의 «도움말»을 누르면 한글 도움말이 브라우저로 열립니다. 인터넷 연결은 필요 없습니다.
 - 글꼴은 물마루를 썼습니다. 라이선스는 묶음 안의 «글꼴 라이선스.txt»에 있습니다.
 
+![캠페인 임무 고르기와 브리핑](images/campaign.png)
+
+![훈련 임무 설명](images/training.png)
+
+![비행 중 설정 메뉴](images/ingame-options.png)
+
 ![무장 구성](images/loadout.png)
 
 ![한글 도움말](images/help.png)
